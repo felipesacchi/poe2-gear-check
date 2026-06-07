@@ -11,10 +11,11 @@ const slot: EquipmentSlot = {
 }
 
 describe('EquipmentCard', () => {
-  it('renders slot name and icon', () => {
+  it('renders slot name', () => {
     render(<EquipmentCard slot={slot} onResistanceChange={() => {}} />)
-    expect(screen.getByText('🪖')).toBeDefined()
     expect(screen.getByText('Helmet')).toBeDefined()
+    expect(screen.getByText('🔥')).toBeDefined()
+    expect(screen.getByText('❄️')).toBeDefined()
   })
 
   it('calls onResistanceChange when input changes', () => {
